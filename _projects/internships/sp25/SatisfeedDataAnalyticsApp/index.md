@@ -9,7 +9,7 @@ client: "Satisfeed"
 client-url: "https://www.satisfeed.org/"
 # demo-url: https://github.com
 description: "Data analytics app."
-logo-full: satisfeed_logo-01.webp
+logo-full: Satisfeed_logo_long.png
 logo-thumb: satisfeed_logo-01-thumb.png
 repo-url: https://github.com/nhuthanhtran/Satisfeed
 photos:
